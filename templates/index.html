@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LearnLoop — Education Resource Intelligence</title>
+<style>
+:root{--navy:#111d2d;--navy2:#20334a;--ink:#1d2837;--muted:#667487;--line:#e2e8ef;--paper:#f5f7fa;--white:#fff;--red:#c83e45;--green:#1f805a;--greenp:#eaf6ef;--gold:#e3ab45;--shadow:0 10px 32px rgba(17,29,45,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--paper);font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink)}button,select,input{font:inherit}.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}.side{background:var(--navy);color:#dbe5f1;padding:25px 17px;display:flex;flex-direction:column;gap:25px}.brand{display:flex;gap:10px;align-items:center;padding:0 7px}.logo{width:36px;height:36px;border-radius:11px;background:var(--green);display:grid;place-items:center;color:white;font-weight:900;font-size:18px}.brand strong{font-size:18px;color:#fff}.brand small{display:block;font-size:10px;color:#a9b9cc;margin-top:3px;letter-spacing:1px;text-transform:uppercase}.navlabel{font-size:10px;font-weight:800;color:#8fa4bc;letter-spacing:1.5px;padding:0 9px;text-transform:uppercase;margin-bottom:7px}.navitem{padding:11px 13px;border-radius:9px;font-size:13px;color:#c3d0e0;display:flex;gap:11px;align-items:center;text-decoration:none;margin:2px 0}.navitem:hover,.navitem:focus{background:#293e56;color:#fff}.navicon{width:18px;text-align:center}.sideNote{margin-top:auto;border:1px solid #34495e;padding:13px;border-radius:12px;color:#b8c7d8;font-size:11px;line-height:1.55}.sideNote b{color:white;display:block;margin-bottom:5px}main{min-width:0}.top{min-height:66px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px;gap:12px}.crumb{font-size:12px;color:var(--muted)}.demo{font-size:10px;font-weight:800;letter-spacing:.7px;color:#93671b;background:#fff4d9;border:1px solid #f0dfb4;border-radius:100px;padding:7px 10px}.content{padding:26px 32px 36px;max-width:1450px;margin:auto}.headrow{display:flex;justify-content:space-between;gap:18px;align-items:flex-start}.eyebrow{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:1.7px;color:var(--green);margin-bottom:8px}.headrow h1{font-size:29px;line-height:1.12;letter-spacing:-.7px;margin:0 0 8px;color:var(--navy)}.sub{font-size:13px;color:var(--muted);max-width:690px;line-height:1.6}.pill{white-space:nowrap;border:1px solid var(--line);background:white;padding:9px 12px;border-radius:10px;color:#415064;font-size:11px;font-weight:700}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:23px 0 21px}.stat{border:1px solid var(--line);background:white;border-radius:13px;padding:15px 14px;min-height:122px}.stat .label{font-size:10px;color:var(--muted);font-weight:800;letter-spacing:.5px;text-transform:uppercase;line-height:1.4}.stat .num{font-size:25px;font-weight:850;color:var(--red);letter-spacing:-.8px;margin:10px 0 5px}.stat p{margin:0;font-size:10px;line-height:1.45;color:var(--muted)}.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(340px,.85fr);gap:16px;align-items:start}.panel{border:1px solid var(--line);background:white;border-radius:15px;box-shadow:var(--shadow);overflow:hidden}.panelhead{padding:18px 20px 13px;border-bottom:1px solid #edf0f4;display:flex;align-items:center;justify-content:space-between;gap:10px}.panelhead h2{font-size:15px;margin:0;color:var(--navy)}.panelhead p{margin:5px 0 0;font-size:11px;color:var(--muted)}.panelbody{padding:18px 20px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field label{display:block;font-size:10px;color:#516174;font-weight:800;text-transform:uppercase;letter-spacing:.5px;margin-bottom:7px}.field select,.field input{width:100%;height:41px;border:1px solid #d9e1e9;border-radius:8px;padding:0 10px;color:var(--ink);background:white}.field select:focus,.field input:focus{border-color:var(--green);outline:3px solid #e7f4ec}.full{grid-column:1/-1}.primary,.secondary{display:inline-block;text-decoration:none;border-radius:9px;padding:12px 15px;font-size:12px;font-weight:800;cursor:pointer}.primary{border:0;background:var(--green);color:white}.primary:hover{background:#176746}.secondary{border:1px solid #dbe2ea;background:white;color:#334256}.buttons{display:flex;gap:9px;align-items:center;margin-top:16px;flex-wrap:wrap}.callout{margin-top:16px;padding:11px 13px;border-radius:9px;background:#f7f9fb;border:1px solid #e9eef3;font-size:10px;line-height:1.55;color:#657386}.output{background:var(--navy);color:white;border-radius:13px;padding:18px}.output .smallcap{font-size:9px;text-transform:uppercase;font-weight:800;letter-spacing:1.5px;color:#94dbc0}.output h3{font-size:18px;line-height:1.2;margin:8px 0;color:#fff}.output p{font-size:11px;line-height:1.65;color:#d3deea;margin:0}.output h4{font-size:10px;color:#a7b9cd;text-transform:uppercase;letter-spacing:1px;margin:17px 0 8px}.output ul{margin:0;padding-left:17px;color:#eef4fa;font-size:11px;line-height:1.7}.measure{display:flex;flex-wrap:wrap;gap:6px}.measure span{font-size:9px;border:1px solid #40566e;color:#e6f1fb;padding:5px 7px;border-radius:100px}.warning{font-size:10px;margin-top:15px;color:#c0cddd;border-top:1px solid #3a4c60;padding-top:12px;line-height:1.5}.bottomgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.smallpanel{padding:17px 19px}.smallpanel h3{margin:0 0 12px;font-size:13px;color:var(--navy)}.rowstat{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border-top:1px solid #edf0f4;padding:10px 0;font-size:11px}.rowstat:first-of-type{border-top:0}.rowstat span{color:var(--muted)}.rowstat strong{text-align:right;color:var(--ink)}.principle{background:var(--greenp);border:1px solid #cce8d8;border-radius:12px;padding:15px 17px;margin-top:16px;display:flex;gap:12px;align-items:flex-start}.check{width:23px;height:23px;display:grid;place-items:center;background:var(--green);color:white;border-radius:50%;font-size:13px;font-weight:900;flex:none}.principle b{font-size:12px;color:#165d40}.principle p{font-size:11px;line-height:1.55;color:#376450;margin:5px 0 0}.section{margin-top:18px}.section .panelbody{line-height:1.65;font-size:12px;color:var(--muted)}.section ul{padding-left:20px}.footer{font-size:9px;line-height:1.55;color:#8290a0;margin-top:17px}.badge{display:inline-block;font-size:9px;background:#edf7f0;color:#1b704e;padding:5px 8px;border-radius:99px;font-weight:800}.anchor{scroll-margin-top:20px}
+@media(max-width:1100px){.app{grid-template-columns:190px minmax(0,1fr)}.content{padding:22px}.stats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.side{padding:20px 12px}.bottomgrid{grid-template-columns:1fr}}@media(max-width:720px){.app{grid-template-columns:1fr}.side{display:none}.top{padding:14px 16px;align-items:flex-start;flex-direction:column}.content{padding:17px}.stats{grid-template-columns:repeat(2,1fr)}.headrow{display:block}.pill{display:inline-block;margin-top:12px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.bottomgrid{grid-template-columns:1fr}.headrow h1{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+  <div class="brand"><div class="logo">L</div><div><strong>LearnLoop</strong><small>Resource intelligence</small></div></div>
+  <div><div class="navlabel">Workspace</div>
+    <a class="navitem" href="#evidence"><span class="navicon">▦</span>Evidence dashboard</a>
+    <a class="navitem" href="#planner"><span class="navicon">◎</span>Pilot planner</a>
+    <a class="navitem" href="#impact"><span class="navicon">↗</span>Impact tracking</a>
+  </div>
+  <div><div class="navlabel">Method</div>
+    <a class="navitem" href="#method"><span class="navicon">◈</span>Transparent rules</a>
+    <a class="navitem" href="#review"><span class="navicon">✓</span>Human review</a>
+  </div>
+  <div class="sideNote"><b>Prototype boundary</b>Offline/local demo using aggregate figures from the hackathon-provided Track 3 brief. No live AI model or learner-level records.</div>
+</aside>
+<main>
+  <div class="top"><div class="crumb">Track 3 / <b>Education + SDG 12</b></div><div class="demo">WORKING DEMO · RULE-BASED MVP</div></div>
+  <div class="content">
+    <div class="headrow"><div><div class="eyebrow">Education resource intelligence</div><h1>Turn evidence into a better school pilot.</h1><div class="sub">LearnLoop helps education programme teams organise challenge data, choose a priority, and draft a measurable plan for reusable learning materials, girls' retention and practical sustainability education.</div></div><div class="pill">Challenge-provided figures · historical charts</div></div>
+
+    <section class="stats anchor" id="evidence">
+      <div class="stat"><div class="label">Chad · out of school</div><div class="num">2.5M</div><p>Children and young people in the challenge chart.</p></div>
+      <div class="stat"><div class="label">Burkina Faso · out of school</div><div class="num">2.5M</div><p>Children and young people in the challenge chart.</p></div>
+      <div class="stat"><div class="label">Mali · no formal education</div><div class="num">70%</div><p>Adults in the challenge chart.</p></div>
+      <div class="stat"><div class="label">Liberia · learning adjusted</div><div class="num">2.2 yrs</div><p>Compared with a 7.4-year global average in the chart.</p></div>
+      <div class="stat"><div class="label">Afghanistan · gender gap</div><div class="num">≈2.6×</div><p>Male-to-female tertiary enrolment ratio shown in the brief.</p></div>
+    </section>
+
+    <div class="grid">
+      <section class="panel anchor" id="planner">
+        <div class="panelhead"><div><h2>Pilot planner</h2><p>Select the priority and draft a plan to validate with local educators.</p></div><span class="badge">Editable assumptions</span></div>
+        <div class="panelbody">
+          <form method="post" action="/">
+            <div class="formgrid">
+              <div class="field"><label for="country">Focus country</label><select name="country" id="country">{% for name in countries %}<option value="{{ name }}" {% if name == plan.country %}selected{% endif %}>{{ name }}</option>{% endfor %}</select></div>
+              <div class="field"><label for="focus">Primary focus</label><select name="focus" id="focus">{% for key, value in focuses.items() %}<option value="{{ key }}" {% if key == plan.focus_key %}selected{% endif %}>{{ value.label }}</option>{% endfor %}</select></div>
+              <div class="field"><label for="schools">Pilot schools (assumption)</label><input name="schools" id="schools" type="number" min="1" max="100" value="{{ plan.schools }}" required></div>
+              <div class="field"><label for="learners">Learners to reach (assumption)</label><input name="learners" id="learners" type="number" min="1" max="100000" value="{{ plan.learners }}" required></div>
+              <div class="field full"><label for="duration">Proposed pilot length</label><select name="duration" id="duration">{% for item in durations %}<option {% if item == plan.duration %}selected{% endif %}>{{ item }}</option>{% endfor %}</select></div>
+            </div>
+            <div class="buttons"><button class="primary" type="submit">Draft evidence-led plan ↗</button><button class="secondary" type="submit" formaction="/export" formmethod="post">Export brief (.txt)</button></div>
+            <div class="callout"><b>Before implementation:</b> confirm the local baseline, target users, partner roles, budget, source definitions and privacy requirements. The figures above describe the brief, not guaranteed outcomes.</div>
+          </form>
+        </div>
+      </section>
+
+      <section class="output" aria-live="polite">
+        <div class="smallcap">Proposed plan · human review required</div>
+        <h3>{{ plan.focus.title }} in {{ plan.country }}.</h3>
+        <p><b>Evidence:</b> {{ plan.country_data.evidence }} Treat this as a prioritisation signal to validate locally, not proof of a cause or a guaranteed outcome.</p>
+        <p style="margin-top:9px"><b>Planning scope:</b> {{ plan.schools }} school(s), approximately {{ plan.learners }} learner(s), over {{ plan.duration }}.</p>
+        <h4>Suggested next actions</h4><ul>{% for item in plan.focus.actions %}<li>{{ item }}</li>{% endfor %}</ul>
+        <h4>Measures to agree during the pilot</h4><div class="measure">{% for item in plan.focus.measures %}<span>{{ item }}</span>{% endfor %}</div>
+        <div class="warning">This MVP uses transparent decision rules and aggregate challenge indicators. It is not a live AI model. Future AI summaries should cite evidence and require educator approval.</div>
+      </section>
+    </div>
+
+    <div class="bottomgrid">
+      <section class="panel smallpanel"><h3>Evidence in the challenge brief</h3>
+        {% for name, item in countries.items() %}<div class="rowstat"><span>{{ name }} · {{ item.indicator }}</span><strong>{{ item.value }}</strong></div>{% endfor %}
+      </section>
+      <section class="panel smallpanel" id="impact"><h3>Impact tracking — proposed measures</h3>
+        <div class="rowstat"><span>Learning progress</span><strong>Baseline vs follow-up check</strong></div>
+        <div class="rowstat"><span>Access and retention</span><strong>Attendance / retention trend</strong></div>
+        <div class="rowstat"><span>Resource efficiency</span><strong>Reuse cycles / replacement purchases</strong></div>
+        <div class="rowstat"><span>Cost</span><strong>Material cost per learner</strong></div>
+        <div class="rowstat"><span>Sustainability learning</span><strong>Practical SDG 12 task</strong></div>
+        <div class="callout">These are proposed indicators. Set baselines and targets with partner schools before reporting impact.</div>
+      </section>
+    </div>
+
+    <section class="panel section anchor" id="method"><div class="panelhead"><div><h2>Transparent decision rules</h2><p>Why the app suggests actions</p></div></div><div class="panelbody">The plan is generated from a visible mapping between the selected country evidence and the selected priority. It does not invent a country score, infer causation, or predict student outcomes. The purpose is to turn a broad challenge indicator into a draft set of questions and actions for a local pilot.</div></section>
+    <section class="panel section anchor" id="review"><div class="panelhead"><div><h2>Educator review and responsible use</h2><p>Human judgement remains in control</p></div></div><div class="panelbody">A school or programme partner should confirm the baseline, context, proposed actions, targets, budget and privacy requirements. Do not upload identifiable student information to this demo. All school and learner counts are planning assumptions, not achieved results.</div></section>
+
+    <div class="footer">LearnLoop • Hackathon prototype • Uses management-provided Track 3 aggregate data • Country indicators come from historical charts and should be cited to the organiser's original sources in the final submission.</div>
+  </div>
+</main>
+</div>
+</body></html>
